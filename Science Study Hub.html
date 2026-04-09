@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Science Study Hub</title>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+<style>
+/* Reset & Body */
+*{margin:0;padding:0;box-sizing:border-box;}
+body{font-family:'Roboto', sans-serif; background:#eef2f7;color:#333;}
+
+/* Header */
+header{
+    background: linear-gradient(135deg,#1abc9c,#16a085);
+    color:white;
+    text-align:center;
+    padding:50px 20px;
+    box-shadow:0 4px 12px rgba(0,0,0,0.1);
+}
+header h1{font-size:2.8rem;margin-bottom:10px;}
+header p{font-size:1.1rem;color:#f0f0f0;}
+
+/* Container */
+.container{width:90%;max-width:1200px;margin:30px auto;display:flex;flex-direction:column;gap:25px;}
+
+/* Folder Card */
+.folder{
+    background:white;
+    border-radius:15px;
+    padding:25px;
+    box-shadow:0 6px 20px rgba(0,0,0,0.08);
+    transition:0.3s;
+}
+.folder:hover{transform: translateY(-3px);}
+.folder h2{
+    color:#2c3e50;
+    font-size:1.8rem;
+    border-bottom:3px solid #16a085;
+    padding-bottom:5px;
+    margin-bottom:15px;
+}
+
+/* Subfolder */
+.subfolder{margin-left:10px;}
+.subfolder h3{
+    color:#16a085;
+    font-size:1.2rem;
+    margin-bottom:10px;
+    cursor:pointer;
+    display:flex; align-items:center;
+}
+.subfolder h3 i{margin-right:8px;transition:0.3s;}
+
+/* Collapsible Content */
+.collapsible{display:none;margin-bottom:15px;}
+
+/* PDF Buttons */
+.pdf-link{
+    display:inline-block;
+    padding:10px 18px;
+    margin:5px 5px 5px 0;
+    background: #3498db;
+    color:white;
+    border-radius:8px;
+    text-decoration:none;
+    transition:0.2s;
+    font-size:0.95rem;
+}
+.pdf-link:hover{background:#2980b9;transform:scale(1.05);}
+
+/* Footer */
+footer{
+    background: linear-gradient(135deg,#1abc9c,#16a085);
+    text-align:center;
+    color:white;
+    padding:25px 10px;
+    margin-top:50px;
+    border-top-left-radius:10px;
+    border-top-right-radius:10px;
+}
+
+/* Responsive */
+@media(max-width:768px){
+    .pdf-link{width:100%;text-align:center;}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>Science Study Hub</h1>
+<p>All Class 9 & 10 Science Resources in one place</p>
+</header>
+
+<div class="container">
+
+<!-- Class 9 -->
+<div class="folder">
+<h2><i class="fas fa-flask"></i> Class 9 Science</h2>
+
+<div class="subfolder">
+<h3 onclick="toggleContent('c9-tests')"><i class="fas fa-vial"></i> Class Tests</h3>
+<div id="c9-tests" class="collapsible">
+<a href="https://drive.google.com/drive/folders/11QIdMAFs_elOBIx_PAd48WwCBYYB-Btu?usp=drive_link" target="_blank" class="pdf-link">Ch-1 Test</a>
+<a href="https://drive.google.com/drive/folders/141RKqplw1YbIyD9d19OlM-oxH858LHjD?usp=drive_link" target="_blank" class="pdf-link">Ch-2 Test</a>
+<a href="https://drive.google.com/drive/folders/160gEcbbijqDb4Sg1_5cM003ymPzsRDsA?usp=drive_link" target="_blank" class="pdf-link">Ch-3 Test</a>
+<a href="https://drive.google.com/drive/folders/1LnUK31xZ8T04Ug_R0KADaSHeyn6rqRlG?usp=drive_link" target="_blank" class="pdf-link">Ch-4 Test</a>
+<a href="https://drive.google.com/drive/folders/1S46oXM8iJ7sRm-OGfDC_yFC4jmFLoV17?usp=drive_link" target="_blank" class="pdf-link">Ch-5 Test</a>
+<a href="https://drive.google.com/drive/folders/1_N0A3F3gN6OlIX09yLud2S21XAeZlnxO?usp=drive_link" target="_blank" class="pdf-link">Ch-6 Test</a>
+<a href="https://drive.google.com/drive/folders/14qg9YjF7jdbPYoVFkAuGU_X3ByqSuyAP?usp=drive_link" target="_blank" class="pdf-link">Ch-7 Test</a>
+<a href="https://drive.google.com/drive/folders/1f8BnjI_2EKraGzJEB-RitUSs0aTQ9SC7?usp=drive_link" target="_blank" class="pdf-link">Ch-8 Test</a>
+<a href="https://drive.google.com/drive/folders/1Q-9Q9zYcuVnNDwV4P3eDim5tgWe7MGIw?usp=drive_link" target="_blank" class="pdf-link">Ch-9 Test</a>
+<a href="https://drive.google.com/drive/folders/1JJshCbYt7Cz5VMPBnx_VxvhyJ0aTc1D9?usp=drive_link" target="_blank" class="pdf-link">Ch-10 Test</a>
+<!-- Add Ch-11 & Ch-12 -->
+</div>
+</div>
+
+<div class="subfolder">
+<h3 onclick="toggleContent('c9-qp')"><i class="fas fa-file-alt"></i> Question Papers</h3>
+<div id="c9-qp" class="collapsible">
+<a href="https://drive.google.com/drive/folders/1MiZMI2Y5vWe0KxzNohiy3qeFtNIMvJIj?usp=drive_link" target="_blank" class="pdf-link">Unit Test I</a>
+<a href="https://drive.google.com/drive/folders/1CmjY60MailIjwx_Mmetz6Wzav8AEt5P4?usp=drive_link" target="_blank" class="pdf-link">Unit Test II</a>
+<a href="https://drive.google.com/drive/folders/1IqWYZurss9qHryOyo_-Ej_18n3W2L6Ts?usp=drive_link" target="_blank" class="pdf-link">Unit Test III</a>
+<a href="https://drive.google.com/drive/folders/1YxYQjIdserYlHMuRzs3yaY6gWqo73PyP?usp=drive_link" target="_blank" class="pdf-link">Full Course Test</a>
+</div>
+</div>
+
+<div class="subfolder">
+<h3 onclick="toggleContent('c9-rev')"><i class="fas fa-book-reader"></i> Revision</h3>
+<div id="c9-rev" class="collapsible">
+<a href="https://drive.google.com/drive/folders/1MiZMI2Y5vWe0KxzNohiy3qeFtNIMvJIj?usp=drive_link" target="_blank" class="pdf-link">Unit Test I</a>
+<a href="https://drive.google.com/drive/folders/1CmjY60MailIjwx_Mmetz6Wzav8AEt5P4?usp=drive_link" target="_blank" class="pdf-link">Unit Test II</a>
+<a href="https://drive.google.com/drive/folders/1IqWYZurss9qHryOyo_-Ej_18n3W2L6Ts?usp=drive_link" target="_blank" class="pdf-link">Unit Test III</a>
+<a href="https://drive.google.com/drive/folders/1YxYQjIdserYlHMuRzs3yaY6gWqo73PyP?usp=drive_link" target="_blank" class="pdf-link">Full Course Test</a>
+</div>
+</div>
+</div>
+
+<!-- Class 10 -->
+<div class="folder">
+<h2><i class="fas fa-flask"></i> Class 10 Science</h2>
+
+<div class="subfolder">
+<h3 onclick="toggleContent('c10-tests')"><i class="fas fa-vial"></i> Class Tests</h3>
+<div id="c10-tests" class="collapsible">
+<a href="https://drive.google.com/drive/folders/16nH67FyRc5Ob0f8svs9WeyYlwrY-sElt?usp=drive_link" target="_blank" class="pdf-link">Ch-1 Test</a>
+<!-- Add Ch-2 to Ch-13 links -->
+</div>
+</div>
+
+<div class="subfolder">
+<h3 onclick="toggleContent('c10-qp')"><i class="fas fa-file-alt"></i> Question Papers</h3>
+<div id="c10-qp" class="collapsible">
+<!-- Add Class 10 Question Paper links -->
+</div>
+</div>
+
+<div class="subfolder">
+<h3 onclick="toggleContent('c10-rev')"><i class="fas fa-book-reader"></i> Revision</h3>
+<div id="c10-rev" class="collapsible">
+<!-- Add Class 10 Revision links -->
+</div>
+</div>
+</div>
+
+</div>
+
+<footer>
+<p>© 2026 Science Study Hub. All Rights Reserved.</p>
+</footer>
+
+<script>
+// Toggle Collapsible
+function toggleContent(id){
+    let el = document.getElementById(id);
+    if(el.style.display === "block") el.style.display = "none";
+    else el.style.display = "block";
+}
+</script>
+
+</body>
+</html>
